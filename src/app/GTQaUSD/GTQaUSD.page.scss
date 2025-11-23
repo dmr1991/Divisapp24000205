@@ -1,0 +1,27 @@
+/* Label separado arriba */
+.input-label {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  margin-top: 10px;
+  color: #ffffff;
+}
+
+.input-box {
+  --highlight-color-focused: #1e90ff;
+  --highlight-color-valid: #1e90ff;
+  --highlight-color-invalid: #ff4d4f;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 4px 6px;
+}
+
+.input-box ion-input {
+  font-size: 1.2rem;
+  font-weight: 500;
+  padding: 8px 0;
+}
+.input-box ion-input::placeholder {
+  color: #ffffff;
+}

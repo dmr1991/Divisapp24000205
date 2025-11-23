@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>{{ pageTitle() }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="input-label">Quetzales (GTQ)</div>
+
+  <ion-item class="resultado-container">
+    <ion-input
+      type="text"
+      inputmode="decimal"
+      pattern="[0-9]*"
+      (ionInput)="onQuetzalesChange($event)"
+      placeholder="Ingresa monto en GTQ a convertir a USD."
+    ></ion-input>
+  </ion-item>
+
+  <!-- Resultado -->
+  <div class="resultado-container">
+    <h2 class="input-label">Dólares (USD)</h2>
+    <ion-card >
+      <ion-card-content >
+        <h1 class="resultado">{{ dolaresOutput() | number:'1.2-2' }}</h1>
+        <p class="tasa">(Tasa: 1 USD = {{ tasaConversion }} GTQ)</p>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>
